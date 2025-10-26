@@ -1,7 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Matija Bujanić| 23.10.2025 |
-|  0.2 |                       |         |            |
+|  0.2 | Popunjen opis projektnog zadatka|Mihael Vranić| 26.10.2025 |
+|  0.3 | Popunjena analiza zahtjeva|Paula Vidak| 26.10.2025. |
 |      |                       |         |            |
 
 
