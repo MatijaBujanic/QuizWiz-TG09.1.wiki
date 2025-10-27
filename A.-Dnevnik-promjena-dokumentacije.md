@@ -3,7 +3,7 @@
 |  0.1 | Napravljen predložak  |Matija Bujanić| 23.10.2025 |
 |  0.2 | Popunjen opis projektnog zadatka|Mihael Vranić| 26.10.2025 |
 |  0.3 | Popunjena analiza zahtjeva|Paula Vidak| 26.10.2025. |
-|      |                       |         |            |
+|  0.4 | Popunjeni obrasci uporabe|Dario Herceg| 27.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
