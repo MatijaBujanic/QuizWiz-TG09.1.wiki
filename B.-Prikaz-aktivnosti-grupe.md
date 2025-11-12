@@ -5,21 +5,61 @@ _**Kontinuirano osvježavanje**_
 
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 9. listopada 2025.
+* Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+    * upsostavljena WhatsApp grupa svih članova grupe
+    * uspostavljena Discord grupa sa svim članovima
+    * dogovorena tema zadatka projekta
+
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 21. listopada 2025.
+* Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, P.Vidak
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+    * dogovorena raspodijela zadataka unutar tima
+    * dogovoreno ime tima i aplikacije
+    * započeta izrada Github repozitorija
+
+3. sastanak
+* Datum: 23. listopada 2025.
+* Prisustvovali: M.Bujanić, M.Vranić, D.Herceg, P.Vidak
+* Teme sastanka:
+    * pregled trenutnog napretka u razvoju
+    * započet sprint
+    * detaljno razrađeni opis projektnog zadatka ([issue #2](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/2)), analiza zahtjeva ([issue #3](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/3)) i specifikacija zahtjeva sustava ([issue #4](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/4))
+
+4. sastanak
+* Datum: 30. listopada 2025.
+* Prisustvovali: M.Bujanić, M.Vranić, D.Herceg, J.M.Šegota, F.Gojak, A.Kasanić, P.Vidak
+* Teme sastanka:
+    * detaljnije razrađivanje arhitekture i dizajna sustava na Github wiki stranici ([issue #6](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/6))
+    * proučavanje alata za frontend
+    * dogovor za razvoj dijagrama baze podataka
+    * početak rada kostura za backend ([issue #5](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/5))
+
+5. sastanak
+* Datum: 3. studenog 2025.
+* Prisustvovali: A.Kasanić, M.Vranić
+* Teme sastanka:
+    * finalna realizacija i konfiguracija modela baze podataka ([issue #11](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/11))
+
+6. sastanak
+* Datum: 6. studenog 2025.
+* Prisustvovali: M.Bujanić, M.Vranić, D.Herceg, A.Kasanić, J.M.Šegota, F.Gojak, P.Vidak
+* Teme sastanka:
+    * dogovor oko deploymenta
+    * dogovor oko finalnog izgleda frontenda ([issue #9](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/9) i [issue #7](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/7))
+    * dogovor za deployment baze preko Supabase ([issue #10](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/10))
+    * dodana vizualna ploča "Plan rada" na Github repozitorij
+    * popravljanje i uređivanje dokumentacije na Github repozitoriju ([issue #8](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/8) i [issue #12](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/12))
+
+7. sastanak
+* Datum: 12. studenog 2025.
+* Prisustvovali: ...
+* Teme sastanka:
+    *   ...
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -32,34 +72,36 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 _**Kontinuirano osvježavanje**_
 
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+|aktivnost|M.Bujanić|A.Kasanić|M.Vranić|J.M.Šegota|F.Gojak|D.Herceg|P.Vidak|
+|-------------|----|----|----|----|----|----|----|
+|Upravljanje projektom||||||||
+|Opis projektnog zadatka||||||||
+|Funkcionalni zahtjevi|||||||2|
+|Opis pojedinih obrazaca||||||||
+|Dijagram obrazaca||||||||
+|Sekvencijski dijagrami||||||||
+|Opis ostalih zahtjeva|||||||4|
+|Arhitektura i dizajn sustava|||||||6|
+|Baza podataka||||||||
+|Dijagram razreda||||||||
+|Dijagram stanja||||||||
+|Dijagram aktivnosti||||||||
+|Dijagram komponenti||||||||
+|Korištene tehnologije i alati||||||||
+|Ispitivanje programskog rješenja||||||||
+|Dijagram razmještaja||||||||
+|Upute za puštanje u pogon||||||||
+|Dnevnik sastajanja|||||||1|
+|Zaključak i budući rad||||||||
+|Popis literature||||||||
+|Izrada aplikacije||||||||
+|Izrada početne stranice||||||||
+|Izrada baze podataka||||||||
+|Spajanje s bazom podataka||||||||
+|Izrada prezentacije||||||||
+|Dokumentacija (README, CONTRIBUTING...)|||||||2|
 
 
 # Dijagram pregleda promjena 
