@@ -50,7 +50,7 @@
     * popravljanje i uređivanje dokumentacije na Github repozitoriju ([issue #8](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/8))
 
 7. sastanak
-* Datum: 12. studenog 2025.
+* Datum: 13. studenog 2025.
 * Prisustvovali: M.Bujanić, A.Kasanić, F.Gojak, J.M.Šegota, D.Herceg, P.Vidak
 * Teme sastanka:
     *   pregled trenutnog napretka u razvoju
