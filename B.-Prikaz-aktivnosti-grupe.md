@@ -1,10 +1,4 @@
-TO DO 
-
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
+# Dnevnik sastajanja
 
 1. sastanak
 * Datum: 9. listopada 2025.
@@ -53,13 +47,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     * dogovor oko finalnog izgleda frontenda ([issue #9](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/9) i [issue #7](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/7))
     * dogovor za deployment baze preko Supabase ([issue #10](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/10))
     * dodana vizualna ploča "Plan rada" na Github repozitorij
-    * popravljanje i uređivanje dokumentacije na Github repozitoriju ([issue #8](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/8) i [issue #12](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/12))
+    * popravljanje i uređivanje dokumentacije na Github repozitoriju ([issue #8](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/8))
 
 7. sastanak
 * Datum: 12. studenog 2025.
-* Prisustvovali: ...
+* Prisustvovali: M.Bujanić, A.Kasanić, F.Gojak, J.M.Šegota, D.Herceg, P.Vidak
 * Teme sastanka:
-    *   ...
+    *   pregled trenutnog napretka u razvoju
+    *   dogovor za dodatnu funkcionalnost - admin stranica i admin login ([issue #13](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/13))
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 

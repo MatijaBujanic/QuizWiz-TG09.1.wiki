@@ -8,7 +8,7 @@
 |  0.6 | Napravljeni sekvencijski dijagrami|Jona Matsumoto Šegota| 29.10.2025. |
 |  0.7 | Napravljena arhitektura i dizajn sustava do dijagrama razreda|Paula Vidak| 4.11.2025. |
 |  0.8 | Napravljen dijagram razreda|Dario Herceg| 10.11.2025.|
-|      |                            |            |            |
+|  0.9 | Dorađen popis sastanaka i tablica aktivnosti grupe | Paula Vidak | 12.11.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
