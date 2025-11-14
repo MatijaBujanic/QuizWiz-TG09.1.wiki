@@ -72,19 +72,19 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |aktivnost|M.Bujanić|A.Kasanić|M.Vranić|J.M.Šegota|F.Gojak|D.Herceg|P.Vidak|
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom||||||||
-|Opis projektnog zadatka||||||||
-|Funkcionalni zahtjevi|||||||2|
+|Opis projektnog zadatka|||4|||||
+|Funkcionalni zahtjevi|||1||||2|
 |Opis pojedinih obrazaca||||||||
 |Dijagram obrazaca||||||||
 |Sekvencijski dijagrami||||||||
 |Opis ostalih zahtjeva|||||||4|
 |Arhitektura i dizajn sustava|||||||6|
-|Baza podataka||||||||
+|Baza podataka|||3|||||
 |Dijagram razreda||||||||
 |Dijagram stanja||||||||
 |Dijagram aktivnosti||||||||
 |Dijagram komponenti||||||||
-|Korištene tehnologije i alati||||||||
+|Korištene tehnologije i alati|||1|||||
 |Ispitivanje programskog rješenja||||||||
 |Dijagram razmještaja||||||||
 |Upute za puštanje u pogon||||||||
@@ -93,10 +93,10 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |Popis literature||||||||
 |Izrada aplikacije||||||||
 |Izrada početne stranice||||||||
-|Izrada baze podataka||||||||
+|Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka||||||||
 |Izrada prezentacije||||||||
-|Dokumentacija (README, CONTRIBUTING...)|||||||2|
+|Dokumentacija (README, CONTRIBUTING...)|||2||||2|
 
 
 # Dijagram pregleda promjena 
