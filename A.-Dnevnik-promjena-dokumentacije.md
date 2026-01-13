@@ -1,13 +1,14 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Matija Bujanić| 23.10.2025. |
-|  0.2 | Popunjen opis projektnog zadatka|Mihael Vranić| 26.10.2025. |
-|  0.3 | Popunjena analiza zahtjeva|Paula Vidak| 26.10.2025. |
-|  0.4 | Popunjeni obrasci uporabe|Dario Herceg| 27.10.2025. |
-|  0.5 | Popunjeni dijagrami obrazaca uporabe|Dario Herceg| 28.10.2025. |
-|  0.6 | Napravljeni sekvencijski dijagrami|Jona Matsumoto Šegota| 29.10.2025. |
-|  0.7 | Napravljena arhitektura i dizajn sustava do dijagrama razreda|Paula Vidak| 4.11.2025. |
-|  0.8 | Napravljen dijagram razreda|Dario Herceg| 10.11.2025.|
+|  0.1 | Napravljen predložak  | Matija Bujanić | 23.10.2025. |
+|  0.2 | Popunjen opis projektnog zadatka | Mihael Vranić | 26.10.2025. |
+|  0.3 | Popunjena analiza zahtjeva | Paula Vidak | 26.10.2025. |
+|  0.4 | Popunjeni obrasci uporabe | Dario Herceg | 27.10.2025. |
+|  0.5 | Popunjeni dijagrami obrazaca uporabe | Dario Herceg | 28.10.2025. |
+|  0.6 | Napravljeni sekvencijski dijagrami | Jona Matsumoto Šegota | 29.10.2025. |
+|  0.7 | Napravljena arhitektura i dizajn sustava do dijagrama razreda | Paula Vidak | 4.11.2025. |
+|  0.8 | Napravljen dijagram razreda | Dario Herceg | 10.11.2025.|
 |  0.9 | Dorađen popis sastanaka i tablica aktivnosti grupe | Paula Vidak | 12.11.2025. |
-| 0.10 | Prepravljene grešaka iz prve predaje | Paula Vidak | 13.1.2026. |
-| 0.11| Napisane korištene tehnologije za implementaciju aplikacije| 13.1.2026.| Paula Vidak |
+| 0.10 | Prepravljene greške iz prve predaje | Paula Vidak | 13.1.2026. |
+| 0.11 | Napisane korištene tehnologije za implementaciju aplikacije | 13.1.2026.| Paula Vidak |
+| 0.12 | Napravljen dijagram stanja | 13.1.2026. | Paula Vidak |
