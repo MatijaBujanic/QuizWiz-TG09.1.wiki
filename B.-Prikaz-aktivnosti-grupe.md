@@ -56,6 +56,30 @@
     *   pregled trenutnog napretka u razvoju
     *   dogovor za dodatnu funkcionalnost - admin stranica i admin login ([issue #13](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/13))
 
+8. sastanak
+* Datum: 11. prosinca 2025.
+* Prisustvovali: D.Herceg, P.Vidak, M. Vranić
+* Teme sastanka:
+    *   pregled prve predaje projekta
+
+9. sastanak
+* Datum: 19. prosinca 2025.
+* Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
+* Teme sastanka:
+    *   dogovor za daljnji rad - potrebne funkcionalnosti, izgled aplikacije...
+
+10. sastanak
+* Datum: 10. siječnja 2026.
+* Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
+* Teme sastanka:
+    *   daljnja raspodijela zadataka unutar tima
+
+11. sastanak
+* Datum: 13. siječnja 2026.
+* Prisustvovali: A. Kasanić, M. Vranić
+* Teme sastanka:
+    *   dogovor za implementaciju baze i početak rada na endpointovima
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)

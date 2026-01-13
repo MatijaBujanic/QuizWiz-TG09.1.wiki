@@ -9,11 +9,5 @@
 |  0.7 | Napravljena arhitektura i dizajn sustava do dijagrama razreda|Paula Vidak| 4.11.2025. |
 |  0.8 | Napravljen dijagram razreda|Dario Herceg| 10.11.2025.|
 |  0.9 | Dorađen popis sastanaka i tablica aktivnosti grupe | Paula Vidak | 12.11.2025. |
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
+| 0.10 | Prepravljene grešaka iz prve predaje | Paula Vidak | 13.1.2026. |
+| 0.11| Napisane korištene tehnologije za implementaciju aplikacije| 13.1.2026.| Paula Vidak |
