@@ -9,8 +9,9 @@
 |  0.7 | Napravljena arhitektura i dizajn sustava do dijagrama razreda | Paula Vidak | 4.11.2025. |
 |  0.8 | Napravljen dijagram razreda | Dario Herceg | 10.11.2025.|
 |  0.9 | Dorađen popis sastanaka i tablica aktivnosti grupe | Paula Vidak | 12.11.2025. |
-| 0.10 | Prepravljene greške iz prve predaje | Paula Vidak | 13.1.2026. |
-| 0.11 | Napisane korištene tehnologije za implementaciju aplikacije | Paula Vidak | 13.1.2026. |
-| 0.12 | Napravljeni dijagrami stanja | Paula Vidak | 13.1.2026. |
-| 0.13 | Napravljeni dijagrami komponenata i razmještaja| Paula Vidak | 14.1.2026. |
-| 0.14 | Napravljeni dijagrami aktivnosti | Dario Herceg | 14.1.2026. |
+|  1.1 | Prepravljene greške iz prve predaje | Paula Vidak | 13.1.2026. |
+|  1.2 | Napisane korištene tehnologije za implementaciju aplikacije | Paula Vidak | 13.1.2026. |
+|  1.3 | Napravljeni dijagrami stanja | Paula Vidak | 13.1.2026. |
+|  1.4 | Napravljeni dijagrami komponenata i razmještaja | Paula Vidak | 14.1.2026. |
+|  1.5 | Napravljeni dijagrami aktivnosti | Dario Herceg | 14.1.2026. |
+|  1.6 | Napisan zaključak i budući rad | Paula Vidak | 15.1.2026. |

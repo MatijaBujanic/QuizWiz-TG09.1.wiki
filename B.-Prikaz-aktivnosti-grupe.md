@@ -72,7 +72,7 @@
 * Datum: 10. siječnja 2026.
 * Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
 * Teme sastanka:
-    *   daljnja raspodijela zadataka unutar tima
+    *   daljnja raspodijela zadataka unutar tima ([issue #22](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/22) i [issue #13](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/13))
 
 11. sastanak
 * Datum: 13. siječnja 2026.
@@ -80,13 +80,18 @@
 * Teme sastanka:
     *   dogovor za implementaciju baze i početak rada na endpointovima
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+12. sastanak
+* Datum: 15. siječnja 2026.
+* Pristutstvovali: M.Bujanić, A.Kasanić, M.Vranić, D.Herceg, F.Gojak, P.Vidak
+* Teme sastanka:
+    *   pregled dosadašnjeg napretka
+    *   usklađivanje dokumentacije i rada aplikacije
+    *   dogovor za ispravak i rad na sitnicama u aplikaciji ([issue #23](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/23) i [issue #24](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/24))
+    *   dogovor za ispitivanje aplikacije
 
-# Tablica aktivnosti
+# Plan rada
+
+## Tablica aktivnosti
 
 _**Kontinuirano osvježavanje**_
 
@@ -97,7 +102,7 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom||||||||
 |Opis projektnog zadatka|||4|||||
-|Funkcionalni zahtjevi|||1||||2|
+|Funkcionalni zahtjevi|||1||||4|
 |Opis pojedinih obrazaca||||||||
 |Dijagram obrazaca||||||||
 |Sekvencijski dijagrami||||||||
@@ -105,16 +110,16 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |Arhitektura i dizajn sustava|||||||6|
 |Baza podataka|||3|||||
 |Dijagram razreda||||||||
-|Dijagram stanja||||||||
+|Dijagram stanja|||||||5|
 |Dijagram aktivnosti||||||||
-|Dijagram komponenti||||||||
-|Korištene tehnologije i alati|||1|||||
+|Dijagram komponenti|||||||2|
+|Korištene tehnologije i alati|||1||||1|
 |Ispitivanje programskog rješenja||||||||
-|Dijagram razmještaja||||||||
+|Dijagram razmještaja|||||||2|
 |Upute za puštanje u pogon||||||||
-|Dnevnik sastajanja|||||||1|
+|Dnevnik sastajanja|||||||2|
 |Zaključak i budući rad||||||||
-|Popis literature||||||||
+|Popis literature|||||||1|
 |Izrada aplikacije||||||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
