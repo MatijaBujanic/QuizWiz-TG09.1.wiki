@@ -102,15 +102,15 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom||||||||
 |Opis projektnog zadatka|||4|||||
-|Funkcionalni zahtjevi|||1||||4|
+|Funkcionalni zahtjevi|||1||||5|
 |Opis pojedinih obrazaca||||||||
 |Dijagram obrazaca||||||||
 |Sekvencijski dijagrami||||||||
 |Opis ostalih zahtjeva|||||||4|
-|Arhitektura i dizajn sustava|||||||6|
+|Arhitektura i dizajn sustava|||||||7|
 |Baza podataka|||3|||||
 |Dijagram razreda||||||||
-|Dijagram stanja|||||||5|
+|Dijagram stanja|||||||4|
 |Dijagram aktivnosti||||||||
 |Dijagram komponenti|||||||2|
 |Korištene tehnologije i alati|||1||||1|
@@ -118,15 +118,15 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |Dijagram razmještaja|||||||2|
 |Upute za puštanje u pogon||||||||
 |Dnevnik sastajanja|||||||2|
-|Zaključak i budući rad||||||||
+|Zaključak i budući rad|||||||1|
 |Popis literature|||||||1|
 |Izrada aplikacije||||||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka||||||||
-|Izrada prezentacije||||||||
+|Izrada prezentacije|||||||4|
 |Dokumentacija (README, CONTRIBUTING...)|||2||||2|
-
+|**Ukupno**|||13||||35|
 
 # Dijagram pregleda promjena 
 
