@@ -95,7 +95,7 @@
 
 |aktivnost|M.Bujanić|A.Kasanić|M.Vranić|J.M.Šegota|F.Gojak|D.Herceg|P.Vidak|
 |-------------|----|----|----|----|----|----|----|
-|Upravljanje projektom||||||||
+|Upravljanje projektom|10|||||||
 |Opis projektnog zadatka|||4|||||
 |Funkcionalni zahtjevi|||1||||5|
 |Opis pojedinih obrazaca||||||||
@@ -116,14 +116,14 @@
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
 |Frontend||||||||
-|Backend||||||||
+|Backend|12|||||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
-|Spajanje s bazom podataka||||||||
-|Spajanje frontenda i backenda||||||||
+|Spajanje s bazom podataka|3|||||||
+|Spajanje frontenda i backenda|5|||||||
 |Izrada prezentacije|||||||4|
 |Dokumentacija (README, CONTRIBUTING...)|||2||||3|
-|**Ukupno**||||||||
+|**Ukupno**|30|||||||
 
 # Dijagram pregleda promjena 
 
