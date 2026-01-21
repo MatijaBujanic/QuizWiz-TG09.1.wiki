@@ -93,11 +93,6 @@
 
 ## Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
 |aktivnost|M.Bujanić|A.Kasanić|M.Vranić|J.M.Šegota|F.Gojak|D.Herceg|P.Vidak|
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom||||||||
@@ -107,7 +102,7 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |Dijagram obrazaca||||||||
 |Sekvencijski dijagrami||||||||
 |Opis ostalih zahtjeva|||||||4|
-|Arhitektura i dizajn sustava|||||||7|
+|Arhitektura i dizajn sustava|||||||8|
 |Baza podataka|||3|||||
 |Dijagram razreda||||||||
 |Dijagram stanja|||||||4|
@@ -116,17 +111,19 @@ aktivnosti. Potrebno je navesti koliko je **sati** koja osoba uložila u pojedin
 |Korištene tehnologije i alati|||1||||1|
 |Ispitivanje programskog rješenja||||||||
 |Dijagram razmještaja|||||||2|
-|Upute za puštanje u pogon||||||||
+|Upute za puštanje u pogon|||||||2|
 |Dnevnik sastajanja|||||||2|
-|Zaključak i budući rad|||||||1|
+|Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
-|Izrada aplikacije||||||||
+|Frontend||||||||
+|Backend||||||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka||||||||
+|Spajanje frontenda i backenda||||||||
 |Izrada prezentacije|||||||4|
-|Dokumentacija (README, CONTRIBUTING...)|||2||||2|
-|**Ukupno**|||13||||35|
+|Dokumentacija (README, CONTRIBUTING...)|||2||||3|
+|**Ukupno**||||||||
 
 # Dijagram pregleda promjena 
 
@@ -137,8 +134,6 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
-
+Naš tim je tijekom rada na ovom projektu ponajviše uvidio koliko je zapravo zahtjevno učinkovito funkcionirati u grupi. Iako smo u početku imali motivaciju i želju za uspjehom, ubrzo smo shvatili da su organizacija rada i međusobna komunikacija ključni faktor koji mogu znatno utjecati na konačni rezultat. Upravo su ti elementi predstavljali jedne od najvećih izazova tijekom izrade projekta, uz dodatni problem nedovoljnog poznavanja alata i tehnologije koje smo koristili.
+Kad bi se neki zadatak pokazao prezahtjevnim za samostalan rad pojedinca, nastojali smo ga rješavati zajedničkim snagama. Takav pristup ponekad je donosio dobre rezultate, dok u nekim situacijama nije bio jednako uspješan, no unatoč tome trudili smo se održavati timski duh i međusobnu podršku. Kroz taj proces naučili smo koliko je važno jasno definirati uloge, odgovornosti i očekivanja među članovima tima.
+Smatramo da je projekt mogao biti izveden uspješnije, ali ne zbog nedostatka truda ili zalaganja, već ponajprije zbog manjka iskustva u timskom radu. Nedovoljno razvijene vještine u kvalitetnoj raspodjeli zadataka, planiranje vremena i pravovremenoj komunikaciji o problemima često su nas usporavale. Ipak, ovo iskustvo smatramo vrijednom lekcijom koja će nam pomoći u budućim projektima, jer smo stekli bolji uvid u važnost suradnje, odgovornosti i otvorene komunikacije unutar tima.
