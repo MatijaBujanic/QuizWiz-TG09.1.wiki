@@ -4,7 +4,7 @@
 * Datum: 9. listopada 2025.
 * Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
 * Teme sastanka:
-    * upsostavljena WhatsApp grupa svih članova grupe
+    * uspostavljena WhatsApp grupa svih članova grupe
     * uspostavljena Discord grupa sa svim članovima
     * dogovorena tema zadatka projekta
 
@@ -12,7 +12,7 @@
 * Datum: 21. listopada 2025.
 * Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, P.Vidak
 * Teme sastanka:
-    * dogovorena raspodijela zadataka unutar tima
+    * dogovorena raspodjela zadataka unutar tima
     * dogovoreno ime tima i aplikacije
     * započeta izrada Github repozitorija
 
@@ -72,7 +72,7 @@
 * Datum: 10. siječnja 2026.
 * Prisustvovali: M.Bujanić, A.Kasanić, J.M.Šegota, M.Vranić, D.Herceg, F.Gojak, P.Vidak
 * Teme sastanka:
-    *   daljnja raspodijela zadataka unutar tima ([issue #22](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/22) i [issue #13](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/13))
+    *   daljnja raspodjela zadataka unutar tima ([issue #22](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/22) i [issue #23](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/23))
 
 11. sastanak
 * Datum: 13. siječnja 2026.
@@ -82,12 +82,19 @@
 
 12. sastanak
 * Datum: 15. siječnja 2026.
-* Pristutstvovali: M.Bujanić, A.Kasanić, M.Vranić, D.Herceg, F.Gojak, P.Vidak
+* Pristustvovali: M.Bujanić, A.Kasanić, M.Vranić, D.Herceg, F.Gojak, P.Vidak
 * Teme sastanka:
     *   pregled dosadašnjeg napretka
-    *   usklađivanje dokumentacije i rada aplikacije
-    *   dogovor za ispravak i rad na sitnicama u aplikaciji ([issue #23](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/23) i [issue #24](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/24))
+    *   usklađivanje dokumentacije i rada aplikacije ([issue #28](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/28))
+    *   dogovor oko povezivanja frontenda i backenda ([issue #24](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/24))
+    *   dogovor povezivanja funkcionalnosti i izgleda određenih stranica ([issue #25](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/25), [issue #26](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/26) i [issue #27](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/27))
     *   dogovor za ispitivanje aplikacije
+
+13. sastanak
+* Datum: 21. siječnja 2026.
+* Prisustvovali: --
+* Teme sastanka:
+    *   --
 
 # Plan rada
 
@@ -97,15 +104,15 @@
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom|10|||||||
 |Opis projektnog zadatka|||4|||||
-|Funkcionalni zahtjevi|||1||||5|
+|Funkcionalni zahtjevi|||1||||4|
 |Opis pojedinih obrazaca||||||||
 |Dijagram obrazaca||||||||
 |Sekvencijski dijagrami||||||||
-|Opis ostalih zahtjeva|||||||4|
-|Arhitektura i dizajn sustava|||||||8|
+|Opis ostalih zahtjeva|||||||5|
+|Arhitektura i dizajn sustava|||||||7|
 |Baza podataka|||3|||||
 |Dijagram razreda||||||||
-|Dijagram stanja|||||||4|
+|Dijagram stanja|||||||3|
 |Dijagram aktivnosti||||||||
 |Dijagram komponenti|||||||2|
 |Korištene tehnologije i alati|||1||||1|
@@ -121,9 +128,10 @@
 |Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka|3||2|||||
 |Spajanje frontenda i backenda|5|||||||
-|Izrada prezentacije|||||||4|
+|Deploy aplikacije||||||||
+|Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2||||3|
-|**Ukupno**|30||35|||||
+|**Ukupno**|30||35||||37|
 
 # Dijagram pregleda promjena 
 
