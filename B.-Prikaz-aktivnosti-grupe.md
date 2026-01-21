@@ -116,10 +116,10 @@
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
 |Frontend||||||||
-|Backend|12|||||||
+|Backend|12||16|||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
-|Spajanje s bazom podataka|3|||||||
+|Spajanje s bazom podataka|3||2|||||
 |Spajanje frontenda i backenda|5|||||||
 |Izrada prezentacije|||||||4|
 |Dokumentacija (README, CONTRIBUTING...)|||2||||3|
