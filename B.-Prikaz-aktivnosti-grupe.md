@@ -107,7 +107,7 @@
 |Funkcionalni zahtjevi|||1||||4|
 |Opis pojedinih obrazaca||||||||
 |Dijagram obrazaca||||||||
-|Sekvencijski dijagrami||||||||
+|Sekvencijski dijagrami||||8||||
 |Opis ostalih zahtjeva|||||||5|
 |Arhitektura i dizajn sustava|||||||7|
 |Baza podataka|||3|||||
@@ -122,7 +122,7 @@
 |Dnevnik sastajanja|||||||2|
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
-|Frontend||||||||
+|Frontend||||25||||
 |Backend|12||20|||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
