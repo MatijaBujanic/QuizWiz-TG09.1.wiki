@@ -15,3 +15,5 @@
 |  1.4 | Napravljeni dijagrami komponenata i razmještaja | Paula Vidak | 14.1.2026. |
 |  1.5 | Napravljeni dijagrami aktivnosti | Dario Herceg | 14.1.2026. |
 |  1.6 | Napisan zaključak i budući rad | Paula Vidak | 15.1.2026. |
+|  1.7 | Napisano ispitivanje programskog rješenja | Paula Vidak | 23.1.2026. |
+|  1.8 | Napisane upute za puštanje u pogon | Paula Vidak | 23.1.2026. |
