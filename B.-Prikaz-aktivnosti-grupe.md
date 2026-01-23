@@ -105,24 +105,24 @@
 |Upravljanje projektom|15|||||||
 |Opis projektnog zadatka|||4|||||
 |Funkcionalni zahtjevi|||1||||4|
-|Opis pojedinih obrazaca||||||||
-|Dijagram obrazaca||||||||
+|Opis pojedinih obrazaca||||||9||
+|Dijagram obrazaca||||||6||
 |Sekvencijski dijagrami||||8||||
 |Opis ostalih zahtjeva|||||||5|
-|Arhitektura i dizajn sustava|||||||7|
+|Arhitektura i dizajn sustava||||||1|7|
 |Baza podataka|||3|||||
-|Dijagram razreda||||||||
+|Dijagram razreda||||||8||
 |Dijagram stanja|||||||3|
-|Dijagram aktivnosti||||||||
+|Dijagram aktivnosti||||||3||
 |Dijagram komponenti|||||||2|
 |Korištene tehnologije i alati|||1||||1|
-|Ispitivanje programskog rješenja||||||||
+|Ispitivanje programskog rješenja||||||6||
 |Dijagram razmještaja|||||||2|
 |Upute za puštanje u pogon|||||||2|
 |Dnevnik sastajanja|||||||2|
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
-|Frontend||||25||||
+|Frontend||||25||3||
 |Backend|15||20|||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
@@ -130,8 +130,8 @@
 |Spajanje frontenda i backenda|5|||5||||
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
-|Dokumentacija (README, CONTRIBUTING...)|||2||||3|
-|**Ukupno**|48||35|38|||37|
+|Dokumentacija (README, CONTRIBUTING...)|||2|||2|3|
+|**Ukupno**|48||35|38||38|37|
 
 # Dijagram pregleda promjena 
 
