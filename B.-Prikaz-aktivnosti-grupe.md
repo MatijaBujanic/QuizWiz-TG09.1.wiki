@@ -123,7 +123,7 @@
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
 |Frontend||||25||3||
-|Backend|15||20|||||
+|Backend|15||22|||||
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka|3||2|||||
@@ -131,7 +131,7 @@
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2|||2|3|
-|**Ukupno**|48||35|38||38|37|
+|**Ukupno**|48||37|38||38|37|
 
 # Dijagram pregleda promjena 
 
