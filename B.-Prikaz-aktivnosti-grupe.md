@@ -131,7 +131,7 @@
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2|||2|3|
-|**Ukupno**|48||37|38||38|37|
+|**Ukupno**|48|39|37|38||38|37|
 
 # Dijagram pregleda promjena 
 
