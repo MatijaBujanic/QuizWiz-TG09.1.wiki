@@ -127,11 +127,11 @@
 |Izrada početne stranice||||||||
 |Izrada baze podataka|||2|||||
 |Spajanje s bazom podataka|3||2|||||
-|Spajanje frontenda i backenda|5|||||||
+|Spajanje frontenda i backenda|5|||5||||
 |Deploy aplikacije||||||||
 |Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2||||3|
-|**Ukupno**|30||35||||37|
+|**Ukupno**|30||35|38|||37|
 
 # Dijagram pregleda promjena 
 
