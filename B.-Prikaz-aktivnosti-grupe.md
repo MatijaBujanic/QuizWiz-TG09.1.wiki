@@ -90,12 +90,6 @@
     *   dogovor povezivanja funkcionalnosti i izgleda određenih stranica ([issue #25](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/25), [issue #26](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/26) i [issue #27](https://github.com/MatijaBujanic/QuizWiz-TG09.1/issues/27))
     *   dogovor za ispitivanje aplikacije
 
-13. sastanak
-* Datum: 21. siječnja 2026.
-* Prisustvovali: --
-* Teme sastanka:
-    *   --
-
 # Plan rada
 
 ## Tablica aktivnosti
@@ -115,10 +109,10 @@
 |Dijagram stanja|||||||3|
 |Dijagram aktivnosti||||||3||
 |Dijagram komponenti|||||||2|
-|Korištene tehnologije i alati||3|1||||1|
+|Korištene tehnologije i alati||3|1||||2|
 |Ispitivanje programskog rješenja||||||6||
 |Dijagram razmještaja|||||||2|
-|Upute za puštanje u pogon|||||||2|
+|Upute za puštanje u pogon|||||||3|
 |Dnevnik sastajanja|||||||2|
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
@@ -131,14 +125,11 @@
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2|||2|3|
-|**Ukupno**|48|39|37|38||38|37|
+|**Ukupno**|48|39|37|38||38|39|
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="1487" height="718" alt="Image" src="https://github.com/user-attachments/assets/876cfcb4-9251-408f-a629-d6953b1f5b6c" />
 
 # Ključni izazovi i rješenja
 
