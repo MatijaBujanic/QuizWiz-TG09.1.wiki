@@ -140,7 +140,7 @@ projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. D
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
 Naš tim je tijekom rada na ovom projektu ponajviše uvidio koliko je zapravo zahtjevno učinkovito funkcionirati u grupi. Iako smo u početku imali motivaciju i želju za uspjehom, ubrzo smo shvatili da su organizacija rada i međusobna komunikacija ključni faktor koji mogu znatno utjecati na konačni rezultat. Upravo su ti elementi predstavljali jedne od najvećih izazova tijekom izrade projekta, uz dodatni problem nedovoljnog poznavanja alata i tehnologije koje smo koristili.
 Kad bi se neki zadatak pokazao prezahtjevnim za samostalan rad pojedinca, nastojali smo ga rješavati zajedničkim snagama. Takav pristup ponekad je donosio dobre rezultate, dok u nekim situacijama nije bio jednako uspješan, no unatoč tome trudili smo se održavati timski duh i međusobnu podršku. Kroz taj proces naučili smo koliko je važno jasno definirati uloge, odgovornosti i očekivanja među članovima tima.
