@@ -109,23 +109,23 @@
 |Dijagram stanja|||||||3|
 |Dijagram aktivnosti||||||3||
 |Dijagram komponenti|||||||2|
-|Korištene tehnologije i alati||3|1||||2|
+|Korištene tehnologije i alati||3|2||||2|
 |Ispitivanje programskog rješenja||||||6||
 |Dijagram razmještaja|||||||2|
 |Upute za puštanje u pogon|||||||3|
 |Dnevnik sastajanja|||||||2|
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
-|Frontend||||25||3||
+|Frontend||||25|22|3||
 |Backend|15|25|22|||||
-|Izrada početne stranice||||||||
+|Izrada početne stranice|||||3|||
 |Izrada baze podataka||2|2|||||
-|Spajanje s bazom podataka|3|3|2|||||
-|Spajanje frontenda i backenda|5|||5||||
+|Spajanje s bazom podataka|3|3|2||7|||
+|Spajanje frontenda i backenda|5|||5|7|||
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
 |Dokumentacija (README, CONTRIBUTING...)|||2|||2|3|
-|**Ukupno**|48|39|37|38||38|39|
+|**Ukupno**|48|39|38|38|39|38|39|
 
 # Dijagram pregleda promjena 
 
