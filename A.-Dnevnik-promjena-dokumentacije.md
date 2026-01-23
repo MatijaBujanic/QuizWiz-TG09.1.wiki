@@ -1,3 +1,4 @@
+# Dnevnik promjene dokumentacije
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  | Matija Bujanić | 23.10.2025. |
