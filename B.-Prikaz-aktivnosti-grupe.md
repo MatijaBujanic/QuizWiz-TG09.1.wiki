@@ -103,19 +103,19 @@
 |aktivnost|M.Bujanić|A.Kasanić|M.Vranić|J.M.Šegota|F.Gojak|D.Herceg|P.Vidak|
 |-------------|----|----|----|----|----|----|----|
 |Upravljanje projektom|15|||||||
-|Opis projektnog zadatka|||4|||||
+|Opis projektnog zadatka||3|4|||||
 |Funkcionalni zahtjevi|||1||||4|
 |Opis pojedinih obrazaca||||||9||
 |Dijagram obrazaca||||||6||
 |Sekvencijski dijagrami||||8||||
 |Opis ostalih zahtjeva|||||||5|
 |Arhitektura i dizajn sustava||||||1|7|
-|Baza podataka|||3|||||
+|Baza podataka||3|3|||||
 |Dijagram razreda||||||8||
 |Dijagram stanja|||||||3|
 |Dijagram aktivnosti||||||3||
 |Dijagram komponenti|||||||2|
-|Korištene tehnologije i alati|||1||||1|
+|Korištene tehnologije i alati||3|1||||1|
 |Ispitivanje programskog rješenja||||||6||
 |Dijagram razmještaja|||||||2|
 |Upute za puštanje u pogon|||||||2|
@@ -123,10 +123,10 @@
 |Zaključak i budući rad|||||||2|
 |Popis literature|||||||1|
 |Frontend||||25||3||
-|Backend|15||22|||||
+|Backend|15|25|22|||||
 |Izrada početne stranice||||||||
-|Izrada baze podataka|||2|||||
-|Spajanje s bazom podataka|3||2|||||
+|Izrada baze podataka||2|2|||||
+|Spajanje s bazom podataka|3|3|2|||||
 |Spajanje frontenda i backenda|5|||5||||
 |Deploy aplikacije|10|||||||
 |Izrada prezentacije|||||||3|
